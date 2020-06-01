@@ -2,7 +2,7 @@
 
 ### Git branch name convention.
 
-The format to name a git branch is: **`category/TICKET-description`**.
+The format to name a git branch is: **`category/description`**.
 
 Possible categories:
 
